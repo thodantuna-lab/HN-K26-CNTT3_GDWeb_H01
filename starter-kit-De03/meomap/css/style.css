@@ -318,3 +318,52 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-img {
+  width: 100%;
+  flex: none;
+}
+
+.card {
+  flex-direction: column;
+  flex-basis: 100%;
+}
+
+.card-img {
+  flex-basis: auto;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    flex-direction: row;
+  }
+
+  .hero-img {
+    width: 45%;
+  }
+
+  .card {
+    flex-direction: row;
+  }
+
+  .card-img {
+    flex: 0 0 40%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: calc((100% - 1.25rem) / 2);
+  }
+}
