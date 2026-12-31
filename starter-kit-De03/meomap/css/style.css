@@ -2,6 +2,9 @@
 
 /* ===== Mục 4.5: box-sizing cho mọi phần tử ===== */
 /* HOAN_THIEN */
+*{
+  box-sizing: border-box;
+}
 
 /* ===== Mục 4.4: định dạng chung ===== */
 
