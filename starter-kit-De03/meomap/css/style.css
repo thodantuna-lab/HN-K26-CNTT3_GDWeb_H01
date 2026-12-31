@@ -26,6 +26,7 @@ h1 {
 .main-nav a {
   /* HOAN_THIEN */
   color: #134e4a;
+  text-decoration: none;
 }
 
 /* SUA_LOI (Mục 4.4): 3 quy tắc dưới đây đang không cho kết quả như yêu cầu */

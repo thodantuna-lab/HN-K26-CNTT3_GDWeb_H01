@@ -3,7 +3,7 @@
 - **Mã đề:** 03
 - **Họ tên: Trần Minh Quân**
 - **Lớp:CNTT 3**
-- **Link repository:**
+- **Link repository:[github.com/thodantuna-lab/HN-K26-CNTT3_GDWeb_H01/upload](https://github.com/thodantuna-lab/HN-K26-CNTT3_GDWeb_H01/upload)**
 - **Hệ điều hành (Windows/macOS):Windows**
 - **Trình duyệt dùng để kiểm tra (Chrome/Edge…):Chrome**
 
